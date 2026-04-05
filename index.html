@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manutenção Prometeon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+</head>
+<body>
+  <div id="loginRoot" class="hidden"></div>
+
+  <div id="appShell" class="hidden">
+    <header class="hero">
+      <div class="hero-card">
+        <div class="hero-text">
+          <div class="hero-mini">SISTEMA OPERACIONAL INDUSTRIAL</div>
+          <h1>Manutenção<br>Prometeon</h1>
+          <p>Escolha uma área no carrossel. Ao tocar em um quadro, a função abre logo abaixo.</p>
+        </div>
+        <div class="hero-side">
+          <button class="hero-gear" id="logoutBtn" title="Sair">⏻</button>
+          <div class="profile-pill">
+            <span id="profileName">-</span>
+            <span>•</span>
+            <span id="profileRole">-</span>
+            <span>•</span>
+            <span id="profileSetor">-</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="carousel-section">
+      <button class="carousel-nav" id="carouselPrev">‹</button>
+      <div class="carousel-wrap">
+        <div class="carousel" id="carouselTrack"></div>
+      </div>
+      <button class="carousel-nav" id="carouselNext">›</button>
+    </section>
+
+    <main class="content">
+      <section id="moduleHost"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
